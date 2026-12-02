@@ -1,0 +1,80 @@
+[
+  {
+    "id": "clutch-sonata",
+    "name": "Clutch Sonata",
+    "collection": "Acordes",
+    "description": "Clutch compacta em crochê com trama em relevo que lembra uma partitura. Discreta e sofisticada.",
+    "materials": ["Fio náutico", "Fecho metálico dourado"],
+    "images": [
+      { "src": "images/clutch-sonata-1.svg", "alt": "Clutch Sonata em crochê cor areia com fecho dourado, vista frontal" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/clutch-sonata",
+    "colors": ["Areia", "Preto"]
+  },
+  {
+    "id": "bolsa-aurora",
+    "name": "Bolsa Aurora",
+    "collection": "Acordes",
+    "description": "Bolsa de mão em crochê com alça rígida. Leve e estruturada, ideal para eventos diurnos.",
+    "materials": ["Fio náutico", "Alça em acrílico"],
+    "images": [
+      { "src": "images/bolsa-aurora-1.svg", "alt": "Bolsa Aurora em crochê cor caramelo, vista frontal" },
+      { "src": "images/bolsa-aurora-2.svg", "alt": "Detalhe da alça de acrílico da Bolsa Aurora" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/bolsa-aurora",
+    "colors": ["Caramelo", "Off-white"],
+    "dimensions": "28 × 18 × 8 cm"
+  },
+  {
+    "id": "bolsa-vitoria-regia",
+    "name": "Bolsa Vitória-Régia",
+    "collection": "Amazônia",
+    "description": "Bolsa tiracolo em crochê com trama inspirada nas folhas da vitória-régia.",
+    "materials": ["Fio náutico", "Alça em corrente dourada"],
+    "images": [
+      { "src": "images/bolsa-vitoria-regia-1.svg", "alt": "Bolsa Vitória-Régia verde em crochê com alça de corrente" },
+      { "src": "images/bolsa-vitoria-regia-2.svg", "alt": "Detalhe da trama circular da Bolsa Vitória-Régia" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/bolsa-vitoria-regia",
+    "colors": ["Verde-musgo"],
+    "dimensions": "30 × 22 × 9 cm",
+    "featured": true
+  },
+  {
+    "id": "bolsa-jasmim",
+    "name": "Bolsa Jasmim",
+    "collection": "Floratta",
+    "description": "Bolsa de ombro em crochê com aplicações florais.",
+    "materials": ["Fio de algodão sintético", "Forro em linho sintético"],
+    "images": [
+      { "src": "images/bolsa-jasmim-1.svg", "alt": "Bolsa Jasmim branca com flores de crochê aplicadas" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/bolsa-jasmim",
+    "dimensions": "32 × 24 × 10 cm"
+  },
+  {
+    "id": "tiracolo-igapo",
+    "name": "Tiracolo Igapó",
+    "collection": "Amazônia",
+    "description": "Bolsa tiracolo pequena em crochê, com tons que remetem às águas escuras dos igapós.",
+    "materials": ["Fio náutico", "Alça em couro sintético"],
+    "images": [
+      { "src": "images/tiracolo-igapo-1.svg", "alt": "Tiracolo Igapó em crochê marrom-escuro com alça longa" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/tiracolo-igapo"
+  },
+  {
+    "id": "clutch-lua",
+    "name": "Clutch Lua",
+    "collection": "Encanto",
+    "description": "Clutch em crochê com fecho magnético, pensada para a noite.",
+    "materials": ["Fio de seda sintética", "Forro em cetim"],
+    "images": [
+      { "src": "images/clutch-lua-1.svg", "alt": "Clutch Lua preta em crochê sobre fundo claro" },
+      { "src": "images/clutch-lua-2.svg", "alt": "Clutch Lua aberta mostrando o forro em cetim" }
+    ],
+    "storeUrl": "https://beratelie.com.br/product-page/clutch-lua",
+    "colors": ["Preto", "Prata"],
+    "featured": true
+  }
+]
