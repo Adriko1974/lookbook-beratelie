@@ -167,6 +167,34 @@ function renderFilters(products) {
   filters.replaceChildren(...buttons);
 }
 
+// ---------- Error and empty states (RF-07) ----------
+
+const STORE_URL = 'https://beratelie.com.br';
+const ERROR_MESSAGE = 'Não foi possível carregar as peças agora. Visite nossa loja.';
+const EMPTY_MESSAGE = 'Nenhuma peça disponível no momento. Visite nossa loja.';
+
+function showMessage(text) {
+  filters.replaceChildren();
+  grid.replaceChildren();
+
+  const box = document.createElement('div');
+  box.className = 'message';
+
+  const paragraph = document.createElement('p');
+  paragraph.className = 'message__text';
+  paragraph.textContent = text;
+
+  const link = document.createElement('a');
+  link.className = 'button';
+  link.href = STORE_URL;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.textContent = 'Ir para a loja';
+
+  box.append(paragraph, link);
+  grid.after(box);
+}
+
 // ---------- Startup (RF-01) ----------
 
 async function loadProducts() {
@@ -185,10 +213,15 @@ async function init() {
   try {
     const data = await loadProducts();
     const products = sortFeaturedFirst(validateProducts(data));
+    if (products.length === 0) {
+      showMessage(EMPTY_MESSAGE);
+      return;
+    }
     renderFilters(products);
     renderProducts(products);
   } catch (error) {
     console.error('[lookbook] Could not load products:', error);
+    showMessage(ERROR_MESSAGE);
   }
 }
 
