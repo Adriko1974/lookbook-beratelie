@@ -33,7 +33,7 @@ Somente os **produtos** vêm do `products.json`; os textos institucionais ficam 
 - **RF-01 — Carregar produtos:** ao abrir a página, carregar `products.json` e montar a galeria.
 - **RF-02 — Card de produto:** cada produto válido gera um card com a primeira foto (capa), o nome e a coleção.
 - **RF-03 — Ordem:** produtos com `featured: true` aparecem primeiro; dentro de cada grupo, vale a ordem do arquivo.
-- **RF-04 — Filtro por coleção:** os botões de filtro são gerados automaticamente a partir das coleções presentes nos produtos, mais a opção **"Todas"** (selecionada por padrão). Ao escolher uma coleção, só os produtos dela aparecem. O botão ativo fica visualmente destacado.
+- **RF-04 — Filtro por coleção:** os botões de filtro são gerados automaticamente a partir das coleções presentes nos produtos, mais a opção **"Todas"** (selecionada por padrão). "Todas" é sempre o primeiro botão; os demais seguem a **ordem alfabética** do nome da coleção (regras do português, ignorando acentos e maiúsculas/minúsculas). Ao escolher uma coleção, só os produtos dela aparecem. O botão ativo fica visualmente destacado.
 - **RF-05 — Abrir detalhe:** ao tocar/clicar em um card, abre-se o modal com:
   - galeria com todas as fotos do produto (navegação entre fotos por setas/botões e por deslize no celular);
   - nome, coleção e descrição;
@@ -153,7 +153,7 @@ Convenção sugerida para nomes de arquivo: `<id-do-produto>-<número>.jpg` (ex.
 - [ ] **CA-04** — Um produto sem campo obrigatório não aparece e gera aviso no console.
 - [ ] **CA-05** — Um produto com campo de tipo errado (ex.: `materials` como texto em vez de lista) não aparece e gera aviso no console.
 - [ ] **CA-06** — Com dois produtos de mesmo `id`, só o primeiro aparece e o segundo gera aviso no console.
-- [ ] **CA-07** — Os botões de filtro listam exatamente as coleções existentes, mais "Todas".
+- [ ] **CA-07** — Os botões de filtro listam exatamente as coleções existentes, em ordem alfabética, precedidas por "Todas".
 - [ ] **CA-08** — Ao escolher uma coleção, apenas os produtos dela são exibidos; "Todas" restaura a lista completa.
 - [ ] **CA-09** — Se o `products.json` estiver ausente ou inválido, aparece a mensagem amigável com link para a loja.
 - [ ] **CA-10** — Tocar em um card abre o modal com todas as fotos e informações do produto; as setas navegam entre as fotos.

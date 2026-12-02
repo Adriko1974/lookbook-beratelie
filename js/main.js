@@ -141,8 +141,9 @@ function renderProducts(products) {
 const ALL_LABEL = 'Todas';
 
 function getCollections(products) {
-  // Set keeps the order in which collections first appear.
-  return [...new Set(products.map((product) => product.collection))];
+  // Unique collection names in alphabetical order (pt-BR rules, so accents sort naturally).
+  const unique = [...new Set(products.map((product) => product.collection))];
+  return unique.sort((a, b) => a.localeCompare(b, 'pt-BR', { sensitivity: 'base' }));
 }
 
 function renderFilters(products) {
