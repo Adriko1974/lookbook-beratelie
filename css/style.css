@@ -108,6 +108,12 @@ a {
   text-align: center;
 }
 
+/* No hero photo yet: fill the whole screen so the text sits at its vertical center. */
+.hero--text-only {
+  min-height: 100vh;
+  min-height: 100svh; /* ignores mobile browser bars where supported */
+}
+
 .hero__eyebrow {
   margin: 0 0 var(--space-1);
   color: var(--color-muted);
