@@ -5,6 +5,7 @@ const PRODUCTS_URL = 'products.json';
 const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 const grid = document.querySelector('.product-grid');
+const filters = document.querySelector('.filters');
 
 // ---------- Validation (RF-08) ----------
 
@@ -135,6 +136,37 @@ function renderProducts(products) {
   grid.replaceChildren(...products.map(createCard));
 }
 
+// ---------- Collection filter (RF-04) ----------
+
+const ALL_LABEL = 'Todas';
+
+function getCollections(products) {
+  // Set keeps the order in which collections first appear.
+  return [...new Set(products.map((product) => product.collection))];
+}
+
+function renderFilters(products) {
+  const labels = [ALL_LABEL, ...getCollections(products)];
+
+  const buttons = labels.map((label) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'filter-button';
+    button.textContent = label;
+    button.setAttribute('aria-pressed', String(label === ALL_LABEL));
+    button.addEventListener('click', () => {
+      buttons.forEach((other) => other.setAttribute('aria-pressed', String(other === button)));
+      const visible = label === ALL_LABEL
+        ? products
+        : products.filter((product) => product.collection === label);
+      renderProducts(visible);
+    });
+    return button;
+  });
+
+  filters.replaceChildren(...buttons);
+}
+
 // ---------- Startup (RF-01) ----------
 
 async function loadProducts() {
@@ -153,6 +185,7 @@ async function init() {
   try {
     const data = await loadProducts();
     const products = sortFeaturedFirst(validateProducts(data));
+    renderFilters(products);
     renderProducts(products);
   } catch (error) {
     console.error('[lookbook] Could not load products:', error);
