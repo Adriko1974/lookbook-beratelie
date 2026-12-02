@@ -1,0 +1,162 @@
+// B & R Atelie Lookbook — loads products.json, validates it and renders the gallery.
+
+const PRODUCTS_URL = 'products.json';
+
+const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+const grid = document.querySelector('.product-grid');
+
+// ---------- Validation (RF-08) ----------
+
+function isNonEmptyString(value) {
+  return typeof value === 'string' && value.trim() !== '';
+}
+
+function isNonEmptyStringArray(value) {
+  return Array.isArray(value) && value.length > 0 && value.every(isNonEmptyString);
+}
+
+function isValidImage(image) {
+  return (
+    image !== null &&
+    typeof image === 'object' &&
+    isNonEmptyString(image.src) &&
+    image.src.startsWith('images/') &&
+    isNonEmptyString(image.alt)
+  );
+}
+
+/**
+ * Returns a list of problems found in a product. An empty list means it is valid.
+ */
+function findProblems(product) {
+  if (product === null || typeof product !== 'object' || Array.isArray(product)) {
+    return ['not an object'];
+  }
+
+  const problems = [];
+
+  if (!isNonEmptyString(product.id) || !ID_PATTERN.test(product.id)) {
+    problems.push('"id" must be a string with lowercase letters, numbers and hyphens');
+  }
+  if (!isNonEmptyString(product.name)) problems.push('"name" must be a non-empty string');
+  if (!isNonEmptyString(product.collection)) problems.push('"collection" must be a non-empty string');
+  if (!isNonEmptyString(product.description)) problems.push('"description" must be a non-empty string');
+  if (!isNonEmptyStringArray(product.materials)) {
+    problems.push('"materials" must be a list with at least one text item');
+  }
+  if (!Array.isArray(product.images) || product.images.length === 0 || !product.images.every(isValidImage)) {
+    problems.push('"images" must be a list of { src: "images/...", alt: "..." } with at least one item');
+  }
+  if (!isNonEmptyString(product.storeUrl) || !product.storeUrl.startsWith('https://')) {
+    problems.push('"storeUrl" must be a full https:// URL');
+  }
+
+  // Optional fields: only checked when present.
+  if (product.colors !== undefined && !(Array.isArray(product.colors) && product.colors.every(isNonEmptyString))) {
+    problems.push('"colors" must be a list of text items');
+  }
+  if (product.dimensions !== undefined && !isNonEmptyString(product.dimensions)) {
+    problems.push('"dimensions" must be a non-empty string');
+  }
+  if (product.featured !== undefined && typeof product.featured !== 'boolean') {
+    problems.push('"featured" must be true or false');
+  }
+
+  return problems;
+}
+
+function describeProduct(product, index) {
+  const position = `#${index + 1}`;
+  return product && isNonEmptyString(product.id) ? `"${product.id}" (${position})` : `at position ${position}`;
+}
+
+/**
+ * Keeps only valid products, skipping duplicated ids, and warns about the rest.
+ */
+function validateProducts(data) {
+  const seenIds = new Set();
+  const valid = [];
+
+  data.forEach((product, index) => {
+    const problems = findProblems(product);
+    if (problems.length > 0) {
+      console.warn(`[lookbook] Product ${describeProduct(product, index)} ignored: ${problems.join('; ')}.`);
+      return;
+    }
+    if (seenIds.has(product.id)) {
+      console.warn(`[lookbook] Product ${describeProduct(product, index)} ignored: duplicated id.`);
+      return;
+    }
+    seenIds.add(product.id);
+    valid.push(product);
+  });
+
+  return valid;
+}
+
+// ---------- Ordering (RF-03) ----------
+
+function sortFeaturedFirst(products) {
+  const featured = products.filter((product) => product.featured === true);
+  const others = products.filter((product) => product.featured !== true);
+  return [...featured, ...others];
+}
+
+// ---------- Rendering (RF-02) ----------
+
+function createCard(product) {
+  const cover = product.images[0];
+
+  const item = document.createElement('li');
+  item.className = 'product-card';
+
+  const image = document.createElement('img');
+  image.className = 'product-card__image';
+  image.src = cover.src;
+  image.alt = cover.alt;
+  image.loading = 'lazy';
+  image.width = 800;
+  image.height = 1000;
+
+  const name = document.createElement('h3');
+  name.className = 'product-card__name';
+  name.textContent = product.name;
+
+  const collection = document.createElement('p');
+  collection.className = 'product-card__collection';
+  collection.textContent = product.collection;
+
+  item.append(image, name, collection);
+  return item;
+}
+
+function renderProducts(products) {
+  grid.replaceChildren(...products.map(createCard));
+}
+
+// ---------- Startup (RF-01) ----------
+
+async function loadProducts() {
+  const response = await fetch(PRODUCTS_URL);
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status} while loading ${PRODUCTS_URL}`);
+  }
+  const data = await response.json();
+  if (!Array.isArray(data)) {
+    throw new Error(`${PRODUCTS_URL} must contain a JSON array`);
+  }
+  return data;
+}
+
+async function init() {
+  try {
+    const data = await loadProducts();
+    const products = sortFeaturedFirst(validateProducts(data));
+    renderProducts(products);
+  } catch (error) {
+    console.error('[lookbook] Could not load products:', error);
+  }
+}
+
+init();
