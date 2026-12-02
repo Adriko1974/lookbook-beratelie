@@ -34,3 +34,5 @@ Página **lookbook (vitrine)** do **B & R Ateliê**, ateliê de bolsas artesanai
 
 - O usuário é **iniciante**. Antes de qualquer mudança grande (nova funcionalidade, reestruturação de arquivos, mudança de design), **explique o plano em linguagem simples e aguarde aprovação** antes de implementar.
 - Mudanças pequenas e pontuais podem ser feitas diretamente, explicando o que foi feito.
+- Faça commits pequenos e frequentes, um por mudança lógica.
+- Nunca altere nada fora desta pasta.
