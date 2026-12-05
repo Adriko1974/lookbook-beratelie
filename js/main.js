@@ -241,18 +241,44 @@ function openModal(product, trigger) {
 
 // ---------- Closing the modal (RF-06) ----------
 
-modal.querySelector('.modal__close').addEventListener('click', () => modal.close());
+// Returns focus to the card that opened the modal. Safe to call more than once.
+function restoreFocus() {
+  const trigger = modalTrigger;
+  modalTrigger = null;
+  if (!trigger) return;
+  trigger.focus();
+  // Right after closing, some browsers still treat the page behind as blocked
+  // for a moment; if focus didn't stick, try again on the next frame.
+  if (document.activeElement !== trigger) {
+    requestAnimationFrame(() => trigger.focus());
+  }
+}
+
+// Closes the modal and restores focus right away, without waiting for the
+// asynchronous 'close' event (Safari doesn't focus buttons on click, so the
+// browser itself has no card to return focus to).
+function closeModal() {
+  if (!modal.open) return;
+  modal.close();
+  restoreFocus();
+}
+
+modal.querySelector('.modal__close').addEventListener('click', closeModal);
 
 // A click whose target is the <dialog> itself landed on the backdrop, outside the content.
 modal.addEventListener('click', (event) => {
-  if (event.target === modal) modal.close();
+  if (event.target === modal) closeModal();
 });
 
-// Fired for every way of closing, including the Esc key (handled natively by <dialog>).
-modal.addEventListener('close', () => {
-  if (modalTrigger) modalTrigger.focus();
-  modalTrigger = null;
+// Esc key: handle it ourselves so focus is restored the same way.
+modal.addEventListener('cancel', (event) => {
+  event.preventDefault();
+  closeModal();
 });
+
+// Fallback for any other way the dialog gets closed (e.g. a browser that
+// ignores preventDefault on repeated Esc presses).
+modal.addEventListener('close', restoreFocus);
 
 modalPrev.addEventListener('click', () => showImage(currentIndex - 1));
 modalNext.addEventListener('click', () => showImage(currentIndex + 1));
