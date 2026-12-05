@@ -120,9 +120,17 @@ function createCard(product) {
   image.width = 800;
   image.height = 1000;
 
+  // The name is a button so the card works with the keyboard;
+  // CSS stretches its click area over the whole card.
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'product-card__button';
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.textContent = product.name;
+
   const name = document.createElement('h3');
   name.className = 'product-card__name';
-  name.textContent = product.name;
+  name.append(button);
 
   const collection = document.createElement('p');
   collection.className = 'product-card__collection';
