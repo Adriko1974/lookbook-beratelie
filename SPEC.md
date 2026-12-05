@@ -156,10 +156,10 @@ Convenção sugerida para nomes de arquivo: `<id-do-produto>-<número>.jpg` (ex.
 - [ ] **CA-07** — Os botões de filtro listam exatamente as coleções existentes, em ordem alfabética, precedidas por "Todas".
 - [ ] **CA-08** — Ao escolher uma coleção, apenas os produtos dela são exibidos; "Todas" restaura a lista completa.
 - [ ] **CA-09** — Se o `products.json` estiver ausente ou inválido, aparece a mensagem amigável com link para a loja.
-- [ ] **CA-10** — Tocar em um card abre o modal com todas as fotos e informações do produto; as setas navegam entre as fotos.
+- [x] **CA-10** — Tocar em um card abre o modal com todas as fotos e informações do produto; as setas navegam entre as fotos.
 - [ ] **CA-11** — Cores e medidas só aparecem quando preenchidas.
 - [ ] **CA-12** — "Ver na loja" abre a `storeUrl` correta em nova aba.
-- [ ] **CA-13** — O modal fecha pelo "X", pela tecla Esc e clicando fora; o foco volta ao card.
+- [x] **CA-13** — O modal fecha pelo "X", pela tecla Esc e clicando fora; o foco volta ao card.
 - [ ] **CA-14** — No celular, deslizar o dedo no modal troca de foto.
 - [ ] **CA-15** — É possível usar toda a página apenas com o teclado.
 - [ ] **CA-16** — Todas as imagens têm `alt` preenchido.
