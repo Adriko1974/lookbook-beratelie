@@ -11,7 +11,7 @@ Página **lookbook (vitrine)** do **B & R Ateliê**, ateliê de bolsas artesanai
 
 - **HTML, CSS e JavaScript puros** — sem frameworks e sem bibliotecas de build.
 - **Sem etapa de build**: os arquivos do repositório são servidos exatamente como estão.
-- Os dados dos produtos ficam em **`products.json`**. O formato desse arquivo será definido depois em uma spec (`SPEC.md`); não invente campos antes disso.
+- Os dados dos produtos ficam em **`products.json`**. O formato desse arquivo está definido na seção 6 do `SPEC.md`; siga esse contrato e não invente campos fora dele.
 - Como a página carrega `products.json` via `fetch`, para testar localmente é preciso um servidor HTTP simples (abrir o `index.html` direto pelo `file://` não funciona).
 
 ## Design
