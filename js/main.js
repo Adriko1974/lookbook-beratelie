@@ -127,6 +127,7 @@ function createCard(product) {
   button.className = 'product-card__button';
   button.setAttribute('aria-haspopup', 'dialog');
   button.textContent = product.name;
+  button.addEventListener('click', () => openModal(product));
 
   const name = document.createElement('h3');
   name.className = 'product-card__name';
@@ -142,6 +143,64 @@ function createCard(product) {
 
 function renderProducts(products) {
   grid.replaceChildren(...products.map(createCard));
+}
+
+// ---------- Product detail modal (RF-05) ----------
+
+const modal = document.querySelector('.modal');
+const modalImage = modal.querySelector('.modal__image');
+const modalCollection = modal.querySelector('.modal__collection');
+const modalTitle = modal.querySelector('.modal__title');
+const modalDescription = modal.querySelector('.modal__description');
+const modalDetails = modal.querySelector('.modal__details');
+const modalStore = modal.querySelector('.modal__store');
+
+/**
+ * Adds a label/value pair to the details list. `value` may be text or an element.
+ */
+function addDetail(label, value) {
+  const term = document.createElement('dt');
+  term.textContent = label;
+  const description = document.createElement('dd');
+  description.append(value);
+  modalDetails.append(term, description);
+}
+
+function createList(items) {
+  const list = document.createElement('ul');
+  items.forEach((text) => {
+    const item = document.createElement('li');
+    item.textContent = text;
+    list.append(item);
+  });
+  return list;
+}
+
+function fillModal(product) {
+  const cover = product.images[0];
+  modalImage.src = cover.src;
+  modalImage.alt = cover.alt;
+
+  modalCollection.textContent = product.collection;
+  modalTitle.textContent = product.name;
+  modalDescription.textContent = product.description;
+
+  modalDetails.replaceChildren();
+  addDetail('Materiais', createList(product.materials));
+  // Optional fields are shown only when filled in.
+  if (product.colors && product.colors.length > 0) {
+    addDetail('Cores', product.colors.join(', '));
+  }
+  if (product.dimensions) {
+    addDetail('Medidas', product.dimensions);
+  }
+
+  modalStore.href = product.storeUrl;
+}
+
+function openModal(product) {
+  fillModal(product);
+  modal.showModal();
 }
 
 // ---------- Collection filter (RF-04) ----------
