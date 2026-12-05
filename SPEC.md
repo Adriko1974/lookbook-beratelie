@@ -160,10 +160,10 @@ Convenção sugerida para nomes de arquivo: `<id-do-produto>-<número>.jpg` (ex.
 - [ ] **CA-11** — Cores e medidas só aparecem quando preenchidas.
 - [ ] **CA-12** — "Ver na loja" abre a `storeUrl` correta em nova aba.
 - [x] **CA-13** — O modal fecha pelo "X", pela tecla Esc e clicando fora; o foco volta ao card.
-- [ ] **CA-14** — No celular, deslizar o dedo no modal troca de foto.
-- [ ] **CA-15** — É possível usar toda a página apenas com o teclado.
-- [ ] **CA-16** — Todas as imagens têm `alt` preenchido.
-- [ ] **CA-17** — A página funciona publicada no GitHub Pages, sem erros no console.
+- [x] **CA-14** — No celular, deslizar o dedo no modal troca de foto.
+- [x] **CA-15** — É possível usar toda a página apenas com o teclado.
+- [x] **CA-16** — Todas as imagens têm `alt` preenchido.
+- [x] **CA-17** — A página funciona publicada no GitHub Pages, sem erros no console.
 
 ## 8. Fora do escopo
 
