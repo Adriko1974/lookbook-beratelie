@@ -54,7 +54,7 @@
     <section id="galeria" class="gallery" aria-labelledby="gallery-title" tabindex="-1">
       <h2 id="gallery-title" class="section-title">Galeria</h2>
       <div class="filters" role="group" aria-label="Filtrar por coleção"></div>
-      <p class="gallery__status" role="status" aria-live="polite"></p>
+      <p class="gallery__status visually-hidden" role="status" aria-live="polite"></p>
       <ul class="product-grid"></ul>
     </section>
   </main>
@@ -62,9 +62,30 @@
   <footer class="footer">
     <h2 class="footer__title">B &amp; R Ateliê</h2>
     <ul class="footer__links">
-      <li><a href="https://beratelie.com.br" target="_blank" rel="noopener">Loja oficial</a></li>
-      <li><a href="https://www.instagram.com/beratelie/" target="_blank" rel="noopener">Instagram @beratelie</a></li>
-      <li><a href="https://wa.me/5551984929785" target="_blank" rel="noopener">WhatsApp (51) 98492-9785</a></li>
+      <li>
+        <a href="https://beratelie.com.br" target="_blank" rel="noopener">
+          <span class="footer__label">Loja oficial</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/beratelie/" target="_blank" rel="noopener">
+          <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4.2" />
+            <circle class="footer__icon-fill" cx="17.3" cy="6.7" r="1.1" />
+          </svg>
+          <span class="footer__label"><span class="visually-hidden">Instagram </span>@beratelie</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://wa.me/5551984929785" target="_blank" rel="noopener">
+          <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8z" />
+            <path class="footer__icon-fill" d="M9.2 7.6c.3 0 .6.1.7.4l.8 1.9c.1.3 0 .6-.2.8l-.6.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.6c.2-.2.5-.3.8-.2l1.9.8c.3.1.4.4.4.7v.6c0 .9-.8 1.6-1.7 1.5-3.6-.4-6.5-3.3-6.9-6.9-.1-.9.6-1.7 1.5-1.7z" />
+          </svg>
+          <span class="footer__label"><span class="visually-hidden">WhatsApp </span>(51) 98492-9785</span>
+        </a>
+      </li>
     </ul>
     <p class="footer__note">Peças artesanais feitas à mão no Brasil.</p>
   </footer>

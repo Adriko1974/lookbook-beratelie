@@ -209,8 +209,8 @@ a {
   color: var(--color-bg);
 }
 
-/* Announces filter results to screen readers without showing on screen. */
-.gallery__status {
+/* Read by screen readers but not shown on screen (e.g. filter results, link names). */
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -496,12 +496,35 @@ body:has(.modal[open]) {
 }
 
 .footer__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   text-decoration: none;
+}
+
+/* Thin line icons in the text color, to match the sober palette. */
+.footer__icon {
+  flex-shrink: 0;
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.footer__icon-fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* Only the text is underlined, not the icon. */
+.footer__label {
   border-bottom: 1px solid var(--color-line);
   transition: border-color var(--transition);
 }
 
-.footer__links a:hover {
+.footer__links a:hover .footer__label {
   border-color: var(--color-text);
 }
 
