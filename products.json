@@ -6,7 +6,10 @@
     "description": "Bolsa feita à mão em crochê com fio náutico, estruturada e elegante. Versátil, pode ser usada como shoulder bag ou clutch, com fecho tipo torniquete e adorno exclusivo.",
     "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/acordes-branco-1.jpg", "alt": "Bolsa Acordes branca em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" }
+      { "src": "images/acordes-branco-1.jpg", "alt": "Bolsa Acordes branca em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" },
+      { "src": "images/acordes-branco-2.jpg", "alt": "Vista frontal da Bolsa Acordes branca com alça de corrente dourada" },
+      { "src": "images/acordes-branco-3.jpg", "alt": "Vista traseira da Bolsa Acordes branca" },
+      { "src": "images/acordes-branco-4.jpg", "alt": "Bolsa Acordes branca aberta, mostrando o forro estampado e os bolsos internos" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/acordes-branco",
     "colors": ["Branco"],
@@ -19,7 +22,10 @@
     "description": "Bolsa feita à mão em crochê com fio náutico, estruturada e elegante. Versátil, pode ser usada como shoulder bag ou clutch, com fecho tipo torniquete e adorno exclusivo.",
     "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/acordes-preto-1.jpg", "alt": "Bolsa Acordes preta em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" }
+      { "src": "images/acordes-preto-1.jpg", "alt": "Bolsa Acordes preta em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" },
+      { "src": "images/acordes-preto-2.jpg", "alt": "Vista frontal da Bolsa Acordes preta com alça de corrente dourada" },
+      { "src": "images/acordes-preto-3.jpg", "alt": "Vista traseira da Bolsa Acordes preta" },
+      { "src": "images/acordes-preto-4.jpg", "alt": "Bolsa Acordes preta aberta, mostrando o forro estampado e os bolsos internos" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/acordes-preto",
     "colors": ["Preto"]
@@ -31,7 +37,10 @@
     "description": "Bolsa de formato hexagonal feita à mão em crochê com fio náutico. Pode ser usada como shoulder bag ou bolsa de mão, com fecho imantado em formato de onça e base reta que a mantém em pé.",
     "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça de mão acrílica", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/amazonia-creme-1.jpg", "alt": "Bolsa Amazônia creme em crochê com tampa sintética, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" }
+      { "src": "images/amazonia-creme-1.jpg", "alt": "Bolsa Amazônia creme em crochê com tampa sintética, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" },
+      { "src": "images/amazonia-creme-2.jpg", "alt": "Vista frontal da Bolsa Amazônia creme com alça de mão acrílica e fecho dourado em formato de onça" },
+      { "src": "images/amazonia-creme-3.jpg", "alt": "Vista traseira da Bolsa Amazônia creme, com a trama circular de crochê" },
+      { "src": "images/amazonia-creme-4.jpg", "alt": "Bolsa Amazônia creme aberta, mostrando o forro estampado e os bolsos internos" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/amazonia-creme",
     "colors": ["Creme"],
@@ -44,7 +53,10 @@
     "description": "Bolsa de formato hexagonal feita à mão em crochê com fio náutico. Pode ser usada como shoulder bag ou bolsa de mão, com fecho imantado em formato de onça e base reta que a mantém em pé.",
     "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça de mão acrílica", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/amazonia-militar-1.jpg", "alt": "Bolsa Amazônia verde-militar em crochê com tampa sintética bege, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" }
+      { "src": "images/amazonia-militar-1.jpg", "alt": "Bolsa Amazônia verde-militar em crochê com tampa sintética bege, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" },
+      { "src": "images/amazonia-militar-2.jpg", "alt": "Vista frontal da Bolsa Amazônia verde-militar com alça de mão acrílica e fecho dourado em formato de onça" },
+      { "src": "images/amazonia-militar-3.jpg", "alt": "Vista traseira da Bolsa Amazônia verde-militar, com a trama circular de crochê" },
+      { "src": "images/amazonia-militar-4.jpg", "alt": "Bolsa Amazônia verde-militar aberta, mostrando o forro estampado e os bolsos internos" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/amazonia-militar",
     "colors": ["Verde-militar"]
@@ -56,7 +68,10 @@
     "description": "Bolsa leve em crochê, com tampa em crochê irlandês bordada com pedrarias. A alça regulável permite usá-la como clutch, transversal ou shoulder bag.",
     "materials": ["Fio 100% polipropileno", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/floratta-lirio-1.jpg", "alt": "Bolsa Floratta lilás com tampa em crochê irlandês, pedrarias, placa dourada com o logotipo e alça de corrente" }
+      { "src": "images/floratta-lirio-1.jpg", "alt": "Bolsa Floratta lilás com tampa em crochê irlandês, pedrarias, placa dourada com o logotipo e alça de corrente" },
+      { "src": "images/floratta-lirio-2.jpg", "alt": "Vista frontal da Bolsa Floratta lilás com alça de mão, tampa em crochê irlandês e pedrarias" },
+      { "src": "images/floratta-lirio-3.jpg", "alt": "Vista traseira da Bolsa Floratta lilás em crochê liso" },
+      { "src": "images/floratta-lirio-4.jpg", "alt": "Bolsa Floratta lilás aberta, mostrando o forro estampado e os bolsos internos" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/floratta-l%C3%ADrio",
     "colors": ["Lilás"]
@@ -68,7 +83,11 @@
     "description": "Carteira compacta feita à mão em crochê e material sintético. Tem espaço para cartões, cédulas e documentos, com fecho imantado.",
     "materials": ["Crochê", "Material sintético"],
     "images": [
-      { "src": "images/encanto-preto-1.jpg", "alt": "Carteira Encanto preta em crochê com aba frontal e pingente dourado com o logotipo" }
+      { "src": "images/encanto-preto-1.jpg", "alt": "Carteira Encanto preta em crochê com aba frontal e pingente dourado com o logotipo" },
+      { "src": "images/encanto-preto-2.jpg", "alt": "Vista frontal da Carteira Encanto preta fechada" },
+      { "src": "images/encanto-preto-3.jpg", "alt": "Vista traseira da Carteira Encanto preta" },
+      { "src": "images/encanto-preto-4.jpg", "alt": "Carteira Encanto preta aberta, mostrando os compartimentos para cartões e cédulas" },
+      { "src": "images/encanto-preto-5.jpg", "alt": "Detalhe interno da Carteira Encanto preta, com bolso para itens pequenos e pingente dourado" }
     ],
     "storeUrl": "https://www.beratelie.com.br/product-page/encanto-preto",
     "colors": ["Preto"],
