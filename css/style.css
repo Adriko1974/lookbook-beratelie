@@ -290,6 +290,170 @@ a {
   color: var(--color-muted);
 }
 
+/* ---------- Product detail modal ---------- */
+
+/* Keep the page behind the modal from scrolling. */
+body:has(.modal[open]) {
+  overflow: hidden;
+}
+
+/* Mobile: the modal fills the whole screen. */
+.modal {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow-y: auto;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.modal[open] {
+  animation: modal-fade var(--transition);
+}
+
+.modal::backdrop {
+  background: rgba(43, 39, 36, 0.6);
+}
+
+.modal[open]::backdrop {
+  animation: modal-fade var(--transition);
+}
+
+@keyframes modal-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.modal__content {
+  position: relative;
+}
+
+.modal__close,
+.modal__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0 0 0.2rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(250, 248, 245, 0.85);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.modal__close:hover,
+.modal__nav:hover {
+  background: var(--color-bg);
+}
+
+.modal__close {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  z-index: 1;
+}
+
+.modal__media {
+  position: relative;
+  background: var(--color-surface);
+}
+
+.modal__image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.modal__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.modal__nav--prev {
+  left: var(--space-1);
+}
+
+.modal__nav--next {
+  right: var(--space-1);
+}
+
+.modal__nav[hidden],
+.modal__counter[hidden] {
+  display: none;
+}
+
+.modal__counter {
+  position: absolute;
+  bottom: var(--space-2);
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.1rem 0.7rem;
+  background: rgba(250, 248, 245, 0.85);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+}
+
+.modal__info {
+  padding: var(--space-4) var(--space-3);
+}
+
+.modal__collection {
+  margin: 0 0 var(--space-1);
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.modal__title {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.modal__description {
+  margin: 0 0 var(--space-3);
+  color: var(--color-muted);
+}
+
+.modal__details {
+  margin: 0 0 var(--space-4);
+  border-top: 1px solid var(--color-line);
+}
+
+.modal__details dt {
+  margin-top: var(--space-2);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.modal__details dd {
+  margin: 0.15rem 0 0;
+}
+
+.modal__details ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
@@ -355,6 +519,24 @@ a {
 
   .section-title {
     font-size: 2.1rem;
+  }
+
+  /* Larger screens: centered window, photo on the left and text on the right. */
+  .modal {
+    width: min(90vw, 1000px);
+    height: auto;
+    max-height: 90vh;
+    margin: auto;
+  }
+
+  .modal__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .modal__info {
+    padding: var(--space-4);
   }
 }
 

@@ -50,5 +50,26 @@
     </ul>
     <p class="footer__note">Peças artesanais feitas à mão no Brasil.</p>
   </footer>
+
+  <dialog class="modal" aria-labelledby="modal-title">
+    <div class="modal__content">
+      <button type="button" class="modal__close" aria-label="Fechar">&times;</button>
+
+      <div class="modal__media">
+        <img class="modal__image" alt="" width="800" height="1000">
+        <button type="button" class="modal__nav modal__nav--prev" aria-label="Foto anterior">&lsaquo;</button>
+        <button type="button" class="modal__nav modal__nav--next" aria-label="Próxima foto">&rsaquo;</button>
+        <p class="modal__counter" aria-live="polite"></p>
+      </div>
+
+      <div class="modal__info">
+        <p class="modal__collection"></p>
+        <h2 id="modal-title" class="modal__title"></h2>
+        <p class="modal__description"></p>
+        <dl class="modal__details"></dl>
+        <a class="button modal__store" target="_blank" rel="noopener">Ver na loja</a>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
