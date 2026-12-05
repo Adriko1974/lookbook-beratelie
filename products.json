@@ -1,80 +1,77 @@
 [
   {
-    "id": "clutch-sonata",
-    "name": "Clutch Sonata",
+    "id": "acordes-branco",
+    "name": "Acordes Branco",
     "collection": "Acordes",
-    "description": "Clutch compacta em crochê com trama em relevo que lembra uma partitura. Discreta e sofisticada.",
-    "materials": ["Fio náutico", "Fecho metálico dourado"],
+    "description": "Bolsa feita à mão em crochê com fio náutico, estruturada e elegante. Versátil, pode ser usada como shoulder bag ou clutch, com fecho tipo torniquete e adorno exclusivo.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/clutch-sonata-1.svg", "alt": "Clutch Sonata em crochê cor areia com fecho dourado, vista frontal" }
+      { "src": "images/acordes-branco-1.jpg", "alt": "Bolsa Acordes branca em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" }
     ],
-    "storeUrl": "https://beratelie.com.br/product-page/clutch-sonata",
-    "colors": ["Areia", "Preto"]
-  },
-  {
-    "id": "bolsa-aurora",
-    "name": "Bolsa Aurora",
-    "collection": "Acordes",
-    "description": "Bolsa de mão em crochê com alça rígida. Leve e estruturada, ideal para eventos diurnos.",
-    "materials": ["Fio náutico", "Alça em acrílico"],
-    "images": [
-      { "src": "images/bolsa-aurora-1.svg", "alt": "Bolsa Aurora em crochê cor caramelo, vista frontal" },
-      { "src": "images/bolsa-aurora-2.svg", "alt": "Detalhe da alça de acrílico da Bolsa Aurora" }
-    ],
-    "storeUrl": "https://beratelie.com.br/product-page/bolsa-aurora",
-    "colors": ["Caramelo", "Off-white"],
-    "dimensions": "28 × 18 × 8 cm"
-  },
-  {
-    "id": "bolsa-vitoria-regia",
-    "name": "Bolsa Vitória-Régia",
-    "collection": "Amazônia",
-    "description": "Bolsa tiracolo em crochê com trama inspirada nas folhas da vitória-régia.",
-    "materials": ["Fio náutico", "Alça em corrente dourada"],
-    "images": [
-      { "src": "images/bolsa-vitoria-regia-1.svg", "alt": "Bolsa Vitória-Régia verde em crochê com alça de corrente" },
-      { "src": "images/bolsa-vitoria-regia-2.svg", "alt": "Detalhe da trama circular da Bolsa Vitória-Régia" }
-    ],
-    "storeUrl": "https://beratelie.com.br/product-page/bolsa-vitoria-regia",
-    "colors": ["Verde-musgo"],
-    "dimensions": "30 × 22 × 9 cm",
+    "storeUrl": "https://www.beratelie.com.br/product-page/acordes-branco",
+    "colors": ["Branco"],
     "featured": true
   },
   {
-    "id": "bolsa-jasmim",
-    "name": "Bolsa Jasmim",
+    "id": "acordes-preto",
+    "name": "Acordes Preto",
+    "collection": "Acordes",
+    "description": "Bolsa feita à mão em crochê com fio náutico, estruturada e elegante. Versátil, pode ser usada como shoulder bag ou clutch, com fecho tipo torniquete e adorno exclusivo.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/acordes-preto-1.jpg", "alt": "Bolsa Acordes preta em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/acordes-preto",
+    "colors": ["Preto"]
+  },
+  {
+    "id": "amazonia-creme",
+    "name": "Amazônia Creme",
+    "collection": "Amazônia",
+    "description": "Bolsa de formato hexagonal feita à mão em crochê com fio náutico. Pode ser usada como shoulder bag ou bolsa de mão, com fecho imantado em formato de onça e base reta que a mantém em pé.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça de mão acrílica", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/amazonia-creme-1.jpg", "alt": "Bolsa Amazônia creme em crochê com tampa sintética, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/amazonia-creme",
+    "colors": ["Creme"],
+    "featured": true
+  },
+  {
+    "id": "amazonia-militar",
+    "name": "Amazônia Militar",
+    "collection": "Amazônia",
+    "description": "Bolsa de formato hexagonal feita à mão em crochê com fio náutico. Pode ser usada como shoulder bag ou bolsa de mão, com fecho imantado em formato de onça e base reta que a mantém em pé.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça de mão acrílica", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/amazonia-militar-1.jpg", "alt": "Bolsa Amazônia verde-militar em crochê com tampa sintética bege, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/amazonia-militar",
+    "colors": ["Verde-militar"]
+  },
+  {
+    "id": "floratta-lirio",
+    "name": "Floratta Lírio",
     "collection": "Floratta",
-    "description": "Bolsa de ombro em crochê com aplicações florais.",
-    "materials": ["Fio de algodão sintético", "Forro em linho sintético"],
+    "description": "Bolsa leve em crochê, com tampa em crochê irlandês bordada com pedrarias. A alça regulável permite usá-la como clutch, transversal ou shoulder bag.",
+    "materials": ["Fio 100% polipropileno", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
     "images": [
-      { "src": "images/bolsa-jasmim-1.svg", "alt": "Bolsa Jasmim branca com flores de crochê aplicadas" }
+      { "src": "images/floratta-lirio-1.jpg", "alt": "Bolsa Floratta lilás com tampa em crochê irlandês, pedrarias, placa dourada com o logotipo e alça de corrente" }
     ],
-    "storeUrl": "https://beratelie.com.br/product-page/bolsa-jasmim",
-    "dimensions": "32 × 24 × 10 cm"
+    "storeUrl": "https://www.beratelie.com.br/product-page/floratta-l%C3%ADrio",
+    "colors": ["Lilás"]
   },
   {
-    "id": "tiracolo-igapo",
-    "name": "Tiracolo Igapó",
-    "collection": "Amazônia",
-    "description": "Bolsa tiracolo pequena em crochê, com tons que remetem às águas escuras dos igapós.",
-    "materials": ["Fio náutico", "Alça em couro sintético"],
-    "images": [
-      { "src": "images/tiracolo-igapo-1.svg", "alt": "Tiracolo Igapó em crochê marrom-escuro com alça longa" }
-    ],
-    "storeUrl": "https://beratelie.com.br/product-page/tiracolo-igapo"
-  },
-  {
-    "id": "clutch-lua",
-    "name": "Clutch Lua",
+    "id": "encanto-preto",
+    "name": "Encanto Preto",
     "collection": "Encanto",
-    "description": "Clutch em crochê com fecho magnético, pensada para a noite.",
-    "materials": ["Fio de seda sintética", "Forro em cetim"],
+    "description": "Carteira compacta feita à mão em crochê e material sintético. Tem espaço para cartões, cédulas e documentos, com fecho imantado.",
+    "materials": ["Crochê", "Material sintético"],
     "images": [
-      { "src": "images/clutch-lua-1.svg", "alt": "Clutch Lua preta em crochê sobre fundo claro" },
-      { "src": "images/clutch-lua-2.svg", "alt": "Clutch Lua aberta mostrando o forro em cetim" }
+      { "src": "images/encanto-preto-1.jpg", "alt": "Carteira Encanto preta em crochê com aba frontal e pingente dourado com o logotipo" }
     ],
-    "storeUrl": "https://beratelie.com.br/product-page/clutch-lua",
-    "colors": ["Preto", "Prata"],
-    "featured": true
+    "storeUrl": "https://www.beratelie.com.br/product-page/encanto-preto",
+    "colors": ["Preto"],
+    "dimensions": "15,5 × 9,5 × 2,5 cm"
   }
 ]
