@@ -9,6 +9,8 @@
   --color-muted: #6b625a;
   --color-accent: #8a6d52;
   --color-line: #ddd5cb;
+  /* Studio background of the product photos: fills the space around a photo shown whole. */
+  --color-photo: #e6e6e6;
 
   --font-serif: "Didot", "Bodoni MT", "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
@@ -257,11 +259,12 @@ a {
   outline-offset: 4px;
 }
 
+/* Most photos are 4:3; "contain" shows the whole bag, never cropping it. */
 .product-card__image {
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  background: var(--color-surface);
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--color-photo);
   transition: opacity var(--transition);
 }
 
@@ -374,15 +377,16 @@ body:has(.modal[open]) {
 
 .modal__media {
   position: relative;
-  background: var(--color-surface);
+  background: var(--color-photo);
   /* The browser handles vertical scrolling; horizontal swipes are left to main.js. */
   touch-action: pan-y;
 }
 
+/* Square frame fits both landscape and portrait photos; "contain" shows each one whole. */
 .modal__image {
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
 }
 
 .modal__nav {
@@ -538,7 +542,8 @@ body:has(.modal[open]) {
   /* Larger screens: centered window, photo on the left and text on the right. */
   .modal {
     width: min(90vw, 1000px);
-    height: auto;
+    /* "auto" would stretch a modal <dialog> to max-height; fit-content follows its content. */
+    height: fit-content;
     max-height: 90vh;
     margin: auto;
   }
@@ -546,7 +551,16 @@ body:has(.modal[open]) {
   .modal__content {
     display: grid;
     grid-template-columns: 1fr 1fr;
+  }
+
+  /* The photo area fills the full height of the window, with the photo centered in it. */
+  .modal__media {
+    display: flex;
     align-items: center;
+  }
+
+  .modal__info {
+    align-self: center;
   }
 
   .modal__info {

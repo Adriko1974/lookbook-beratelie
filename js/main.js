@@ -117,8 +117,9 @@ function createCard(product) {
   image.src = cover.src;
   image.alt = cover.alt;
   image.loading = 'lazy';
-  image.width = 800;
-  image.height = 1000;
+  // Intrinsic size hint (4:3, like most photos) so the layout doesn't jump while loading.
+  image.width = 1200;
+  image.height = 900;
 
   // The name is a button so the card works with the keyboard;
   // CSS stretches its click area over the whole card.
