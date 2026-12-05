@@ -127,7 +127,7 @@ function createCard(product) {
   button.className = 'product-card__button';
   button.setAttribute('aria-haspopup', 'dialog');
   button.textContent = product.name;
-  button.addEventListener('click', () => openModal(product));
+  button.addEventListener('click', () => openModal(product, button));
 
   const name = document.createElement('h3');
   name.className = 'product-card__name';
@@ -219,10 +219,29 @@ function fillModal(product) {
   modalStore.href = product.storeUrl;
 }
 
-function openModal(product) {
+// The card button that opened the modal, so focus can return to it (RF-06).
+let modalTrigger = null;
+
+function openModal(product, trigger) {
+  modalTrigger = trigger;
   fillModal(product);
   modal.showModal();
 }
+
+// ---------- Closing the modal (RF-06) ----------
+
+modal.querySelector('.modal__close').addEventListener('click', () => modal.close());
+
+// A click whose target is the <dialog> itself landed on the backdrop, outside the content.
+modal.addEventListener('click', (event) => {
+  if (event.target === modal) modal.close();
+});
+
+// Fired for every way of closing, including the Esc key (handled natively by <dialog>).
+modal.addEventListener('close', () => {
+  if (modalTrigger) modalTrigger.focus();
+  modalTrigger = null;
+});
 
 modalPrev.addEventListener('click', () => showImage(currentIndex - 1));
 modalNext.addEventListener('click', () => showImage(currentIndex + 1));
