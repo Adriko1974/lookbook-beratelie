@@ -92,5 +92,99 @@
     "storeUrl": "https://www.beratelie.com.br/product-page/encanto-preto",
     "colors": ["Preto"],
     "dimensions": "15,5 × 9,5 × 2,5 cm"
+  },
+  {
+    "id": "acordes-vermelho-circulo",
+    "name": "Acordes Vermelho-Círculo",
+    "collection": "Acordes",
+    "description": "Bolsa feita à mão em crochê com fio náutico, estruturada e elegante. Versátil, pode ser usada como shoulder bag ou clutch, com fecho tipo torniquete e adorno exclusivo.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/acordes-vermelho-circulo-1.jpg", "alt": "Bolsa Acordes vermelha em crochê com faixa sintética, fecho torniquete dourado, alça de corrente e pingente de franja" },
+      { "src": "images/acordes-vermelho-circulo-2.jpg", "alt": "Vista frontal da Bolsa Acordes vermelha com alça de corrente dourada" },
+      { "src": "images/acordes-vermelho-circulo-3.jpg", "alt": "Vista traseira da Bolsa Acordes vermelha" },
+      { "src": "images/acordes-vermelho-circulo-4.jpg", "alt": "Bolsa Acordes vermelha aberta, mostrando o forro estampado e os bolsos internos" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/acordes-vermelho-c%C3%ADrculo",
+    "colors": ["Vermelho-Círculo"]
+  },
+  {
+    "id": "amazonia-azul-marinho",
+    "name": "Amazônia Azul-Marinho",
+    "collection": "Amazônia",
+    "description": "Bolsa de formato hexagonal feita à mão em crochê com fio náutico. Pode ser usada como shoulder bag ou bolsa de mão, com fecho imantado em formato de onça e base reta que a mantém em pé.",
+    "materials": ["Fio náutico", "Forro em tecido impermeável", "Alça de mão acrílica", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/amazonia-azul-marinho-1.jpg", "alt": "Bolsa Amazônia azul-marinho em crochê com tampa sintética, alça de mão acrílica, fecho dourado em formato de onça e alça de corrente" },
+      { "src": "images/amazonia-azul-marinho-2.jpg", "alt": "Vista frontal da Bolsa Amazônia azul-marinho com alça de mão acrílica e fecho dourado em formato de onça" },
+      { "src": "images/amazonia-azul-marinho-3.jpg", "alt": "Vista traseira da Bolsa Amazônia azul-marinho, com a trama circular de crochê" },
+      { "src": "images/amazonia-azul-marinho-4.jpg", "alt": "Bolsa Amazônia azul-marinho aberta, mostrando o forro estampado e os bolsos internos" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/amazonia-azul-marinho",
+    "colors": ["Azul-marinho"]
+  },
+  {
+    "id": "floratta-cobre",
+    "name": "Floratta Cobre",
+    "collection": "Floratta",
+    "description": "Bolsa leve em crochê, com tampa em crochê irlandês bordada com pedrarias. A alça regulável permite usá-la como clutch, transversal ou shoulder bag.",
+    "materials": ["Fio 100% polipropileno", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/floratta-cobre-1.jpg", "alt": "Bolsa Floratta cor cobre com tampa em crochê irlandês, pedrarias, placa dourada com o logotipo e alça de corrente" },
+      { "src": "images/floratta-cobre-2.jpg", "alt": "Vista frontal da Bolsa Floratta cor cobre com alça de mão, tampa em crochê irlandês e pedrarias" },
+      { "src": "images/floratta-cobre-3.jpg", "alt": "Vista traseira da Bolsa Floratta cor cobre em crochê liso" },
+      { "src": "images/floratta-cobre-4.jpg", "alt": "Bolsa Floratta cor cobre aberta, mostrando o forro estampado e os bolsos internos" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/floratta",
+    "colors": ["Cobre"]
+  },
+  {
+    "id": "floratta-azul-bic",
+    "name": "Floratta Azul-Bic",
+    "collection": "Floratta",
+    "description": "Bolsa leve em crochê, com tampa em crochê irlandês bordada com pedrarias. A alça regulável permite usá-la como clutch, transversal ou shoulder bag.",
+    "materials": ["Fio 100% polipropileno", "Forro em tecido impermeável", "Alça em corrente e material sintético"],
+    "images": [
+      { "src": "images/floratta-azul-bic-1.jpg", "alt": "Bolsa Floratta azul-bic com tampa em crochê irlandês, pedrarias, placa dourada com o logotipo e alça de corrente" },
+      { "src": "images/floratta-azul-bic-2.jpg", "alt": "Vista frontal da Bolsa Floratta azul-bic com alça de mão, tampa em crochê irlandês e pedrarias" },
+      { "src": "images/floratta-azul-bic-3.jpg", "alt": "Vista traseira da Bolsa Floratta azul-bic em crochê liso" },
+      { "src": "images/floratta-azul-bic-4.jpg", "alt": "Bolsa Floratta azul-bic aberta, mostrando o forro estampado e os bolsos internos" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/floratta-azul",
+    "colors": ["Azul-bic"]
+  },
+  {
+    "id": "encanto-rosa-concha",
+    "name": "Encanto Rosa Concha",
+    "collection": "Encanto",
+    "description": "Carteira compacta feita à mão em crochê e material sintético. Tem espaço para cartões, cédulas e documentos, com fecho imantado.",
+    "materials": ["Crochê", "Material sintético"],
+    "images": [
+      { "src": "images/encanto-rosa-concha-1.jpg", "alt": "Carteira Encanto rosa em crochê com aba frontal e pingente dourado com o logotipo" },
+      { "src": "images/encanto-rosa-concha-2.jpg", "alt": "Vista frontal da Carteira Encanto rosa fechada" },
+      { "src": "images/encanto-rosa-concha-3.jpg", "alt": "Vista traseira da Carteira Encanto rosa" },
+      { "src": "images/encanto-rosa-concha-4.jpg", "alt": "Carteira Encanto rosa aberta, mostrando os compartimentos para cartões e cédulas" },
+      { "src": "images/encanto-rosa-concha-5.jpg", "alt": "Detalhe interno da Carteira Encanto rosa, com bolso para itens pequenos e pingente dourado" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/encanto",
+    "colors": ["Rosa Concha"],
+    "dimensions": "15,5 × 9,5 × 2,5 cm"
+  },
+  {
+    "id": "encanto-azul-geleiras",
+    "name": "Encanto Azul Geleiras",
+    "collection": "Encanto",
+    "description": "Carteira compacta feita à mão em crochê e material sintético. Tem espaço para cartões, cédulas e documentos, com fecho imantado.",
+    "materials": ["Crochê", "Material sintético"],
+    "images": [
+      { "src": "images/encanto-azul-geleiras-1.jpg", "alt": "Carteira Encanto azul-clara em crochê com aba frontal e pingente dourado com o logotipo" },
+      { "src": "images/encanto-azul-geleiras-2.jpg", "alt": "Vista frontal da Carteira Encanto azul-clara fechada" },
+      { "src": "images/encanto-azul-geleiras-3.jpg", "alt": "Vista traseira da Carteira Encanto azul-clara" },
+      { "src": "images/encanto-azul-geleiras-4.jpg", "alt": "Carteira Encanto azul-clara aberta, mostrando os compartimentos para cartões e cédulas" },
+      { "src": "images/encanto-azul-geleiras-5.jpg", "alt": "Detalhe interno da Carteira Encanto azul-clara, com bolso para itens pequenos e pingente dourado" }
+    ],
+    "storeUrl": "https://www.beratelie.com.br/product-page/encanto-azul-geleiras",
+    "colors": ["Azul Geleiras"],
+    "dimensions": "15,5 × 9,5 × 2,5 cm"
   }
 ]
