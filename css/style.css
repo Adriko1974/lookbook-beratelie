@@ -98,24 +98,32 @@ a {
 
 /* ---------- Hero ---------- */
 
+/* The hero fills the whole screen so the logo sits at its vertical center. */
 .hero {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 80vh;
+  min-height: 100vh;
+  min-height: 100svh; /* ignores mobile browser bars where supported */
   padding: var(--space-5) var(--space-2);
   background: var(--color-surface);
   text-align: center;
 }
 
-/* No hero photo yet: fill the whole screen so the text sits at its vertical center. */
-.hero--text-only {
-  min-height: 100vh;
-  min-height: 100svh; /* ignores mobile browser bars where supported */
+/* The logos are black ink; "multiply" blends any edge pixels into the background. */
+.hero__symbol,
+.hero__wordmark {
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.hero__symbol {
+  width: 6rem;
+  margin: 0 auto var(--space-3);
 }
 
 .hero__eyebrow {
-  margin: 0 0 var(--space-1);
+  margin: 0 0 var(--space-2);
   color: var(--color-muted);
   font-size: 0.75rem;
   letter-spacing: 0.3em;
@@ -123,12 +131,12 @@ a {
 }
 
 .hero__title {
-  margin: 0 0 var(--space-2);
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: 2.75rem;
-  line-height: 1.1;
-  letter-spacing: 0.03em;
+  margin: 0 0 var(--space-3);
+}
+
+.hero__wordmark {
+  width: min(80vw, 20rem);
+  margin: 0 auto;
 }
 
 .hero__tagline {
@@ -501,8 +509,12 @@ body:has(.modal[open]) {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .hero__title {
-    font-size: 3.5rem;
+  .hero__symbol {
+    width: 7.5rem;
+  }
+
+  .hero__wordmark {
+    width: 26rem;
   }
 
   .footer__links {

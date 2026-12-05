@@ -20,10 +20,10 @@ A página é única (`index.html`), com as seções nesta ordem:
 
 | # | Seção | Conteúdo | Origem do conteúdo |
 |---|---|---|---|
-| 1 | **Capa (hero)** | Logo/nome do ateliê, frase de impacto, foto de destaque e botão que rola até a galeria | HTML **[A PREENCHER: frase e foto]** |
+| 1 | **Capa (hero)** | Logo (símbolo e nome) do ateliê, frase de impacto e botão que rola até a galeria | HTML — frase: "O luxo do feito à mão"; logos da loja oficial em `assets/` |
 | 2 | **Sobre o ateliê** | Texto curto sobre a história, o crochê artesanal e os materiais | HTML **[A PREENCHER: texto]** |
 | 3 | **Galeria** | Botões de filtro por coleção + grade de cards de produtos | `products.json` |
-| 4 | **Contato e redes** (rodapé) | Instagram, WhatsApp, link para a loja oficial | HTML — Instagram: [@beratelie](https://www.instagram.com/beratelie/) · **[A PREENCHER: número de WhatsApp]** |
+| 4 | **Contato e redes** (rodapé) | Instagram, WhatsApp, link para a loja oficial | HTML — Instagram: [@beratelie](https://www.instagram.com/beratelie/) · WhatsApp: (51) 98492-9785 |
 | — | **Modal de detalhe** | Janela sobreposta com fotos e informações de um produto | `products.json` |
 
 Somente os **produtos** vêm do `products.json`; os textos institucionais ficam diretamente no HTML.
