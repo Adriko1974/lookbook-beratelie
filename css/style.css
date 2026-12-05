@@ -375,6 +375,8 @@ body:has(.modal[open]) {
 .modal__media {
   position: relative;
   background: var(--color-surface);
+  /* The browser handles vertical scrolling; horizontal swipes are left to main.js. */
+  touch-action: pan-y;
 }
 
 .modal__image {

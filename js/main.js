@@ -253,6 +253,33 @@ modal.addEventListener('keydown', (event) => {
   if (event.key === 'ArrowRight') showImage(currentIndex + 1);
 });
 
+// ---------- Swipe between photos on touch screens (RF-05) ----------
+
+const modalMedia = modal.querySelector('.modal__media');
+
+// Minimum horizontal distance, in pixels, for a gesture to count as a swipe.
+const SWIPE_THRESHOLD = 50;
+
+let touchStartX = 0;
+let touchStartY = 0;
+
+modalMedia.addEventListener('touchstart', (event) => {
+  const touch = event.changedTouches[0];
+  touchStartX = touch.clientX;
+  touchStartY = touch.clientY;
+}, { passive: true });
+
+modalMedia.addEventListener('touchend', (event) => {
+  if (currentImages.length < 2) return;
+  const touch = event.changedTouches[0];
+  const deltaX = touch.clientX - touchStartX;
+  const deltaY = touch.clientY - touchStartY;
+  // Ignore short taps and mostly vertical gestures (those scroll the modal).
+  if (Math.abs(deltaX) < SWIPE_THRESHOLD || Math.abs(deltaX) < Math.abs(deltaY)) return;
+  // Finger moving left reveals the next photo, like turning a page.
+  showImage(deltaX < 0 ? currentIndex + 1 : currentIndex - 1);
+}, { passive: true });
+
 // ---------- Collection filter (RF-04) ----------
 
 const ALL_LABEL = 'Todas';
