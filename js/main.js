@@ -154,6 +154,23 @@ const modalTitle = modal.querySelector('.modal__title');
 const modalDescription = modal.querySelector('.modal__description');
 const modalDetails = modal.querySelector('.modal__details');
 const modalStore = modal.querySelector('.modal__store');
+const modalPrev = modal.querySelector('.modal__nav--prev');
+const modalNext = modal.querySelector('.modal__nav--next');
+const modalCounter = modal.querySelector('.modal__counter');
+
+// Photos of the product currently open and the index of the one on screen.
+let currentImages = [];
+let currentIndex = 0;
+
+function showImage(index) {
+  const total = currentImages.length;
+  // Wrap around: after the last photo comes the first, and vice versa.
+  currentIndex = (index + total) % total;
+  const image = currentImages[currentIndex];
+  modalImage.src = image.src;
+  modalImage.alt = image.alt;
+  modalCounter.textContent = `${currentIndex + 1} / ${total}`;
+}
 
 /**
  * Adds a label/value pair to the details list. `value` may be text or an element.
@@ -177,9 +194,13 @@ function createList(items) {
 }
 
 function fillModal(product) {
-  const cover = product.images[0];
-  modalImage.src = cover.src;
-  modalImage.alt = cover.alt;
+  currentImages = product.images;
+  showImage(0);
+  // Arrows and counter only make sense with more than one photo.
+  const single = currentImages.length < 2;
+  modalPrev.hidden = single;
+  modalNext.hidden = single;
+  modalCounter.hidden = single;
 
   modalCollection.textContent = product.collection;
   modalTitle.textContent = product.name;
@@ -202,6 +223,16 @@ function openModal(product) {
   fillModal(product);
   modal.showModal();
 }
+
+modalPrev.addEventListener('click', () => showImage(currentIndex - 1));
+modalNext.addEventListener('click', () => showImage(currentIndex + 1));
+
+// Left/right arrow keys also change the photo.
+modal.addEventListener('keydown', (event) => {
+  if (currentImages.length < 2) return;
+  if (event.key === 'ArrowLeft') showImage(currentIndex - 1);
+  if (event.key === 'ArrowRight') showImage(currentIndex + 1);
+});
 
 // ---------- Collection filter (RF-04) ----------
 
