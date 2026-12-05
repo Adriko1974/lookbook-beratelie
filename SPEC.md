@@ -147,18 +147,18 @@ Convenção sugerida para nomes de arquivo: `<id-do-produto>-<número>.jpg` (ex.
 
 ## 7. Critérios de aceite
 
-- [ ] **CA-01** — Em um celular de 360px de largura, a galeria mostra 1 coluna e não há rolagem horizontal.
-- [ ] **CA-02** — Em telas maiores, a grade passa a ter mais colunas, mantendo as proporções das fotos.
-- [ ] **CA-03** — Todos os produtos válidos do `products.json` aparecem; os com `featured: true` aparecem primeiro.
-- [ ] **CA-04** — Um produto sem campo obrigatório não aparece e gera aviso no console.
-- [ ] **CA-05** — Um produto com campo de tipo errado (ex.: `materials` como texto em vez de lista) não aparece e gera aviso no console.
-- [ ] **CA-06** — Com dois produtos de mesmo `id`, só o primeiro aparece e o segundo gera aviso no console.
-- [ ] **CA-07** — Os botões de filtro listam exatamente as coleções existentes, em ordem alfabética, precedidas por "Todas".
-- [ ] **CA-08** — Ao escolher uma coleção, apenas os produtos dela são exibidos; "Todas" restaura a lista completa.
-- [ ] **CA-09** — Se o `products.json` estiver ausente ou inválido, aparece a mensagem amigável com link para a loja.
+- [x] **CA-01** — Em um celular de 360px de largura, a galeria mostra 1 coluna e não há rolagem horizontal.
+- [x] **CA-02** — Em telas maiores, a grade passa a ter mais colunas, mantendo as proporções das fotos.
+- [x] **CA-03** — Todos os produtos válidos do `products.json` aparecem; os com `featured: true` aparecem primeiro.
+- [x] **CA-04** — Um produto sem campo obrigatório não aparece e gera aviso no console.
+- [x] **CA-05** — Um produto com campo de tipo errado (ex.: `materials` como texto em vez de lista) não aparece e gera aviso no console.
+- [x] **CA-06** — Com dois produtos de mesmo `id`, só o primeiro aparece e o segundo gera aviso no console.
+- [x] **CA-07** — Os botões de filtro listam exatamente as coleções existentes, em ordem alfabética, precedidas por "Todas".
+- [x] **CA-08** — Ao escolher uma coleção, apenas os produtos dela são exibidos; "Todas" restaura a lista completa.
+- [x] **CA-09** — Se o `products.json` estiver ausente ou inválido, aparece a mensagem amigável com link para a loja.
 - [x] **CA-10** — Tocar em um card abre o modal com todas as fotos e informações do produto; as setas navegam entre as fotos.
-- [ ] **CA-11** — Cores e medidas só aparecem quando preenchidas.
-- [ ] **CA-12** — "Ver na loja" abre a `storeUrl` correta em nova aba.
+- [x] **CA-11** — Cores e medidas só aparecem quando preenchidas.
+- [x] **CA-12** — "Ver na loja" abre a `storeUrl` correta em nova aba.
 - [x] **CA-13** — O modal fecha pelo "X", pela tecla Esc e clicando fora; o foco volta ao card.
 - [x] **CA-14** — No celular, deslizar o dedo no modal troca de foto.
 - [x] **CA-15** — É possível usar toda a página apenas com o teclado.
