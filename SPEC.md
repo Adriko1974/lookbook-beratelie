@@ -143,7 +143,7 @@ Convenção sugerida para nomes de arquivo: `<id-do-produto>-<número>.jpg` (ex.
 ]
 ```
 
-> As coleções (Acordes, Amazônia, Floratta e Encanto) são reais; os **produtos** acima são fictícios, apenas para ilustrar o formato. **[A PREENCHER: produtos reais]**
+> As coleções (Acordes, Amazônia, Floratta e Encanto) são reais; os **produtos** acima são fictícios, apenas para ilustrar o formato. O `products.json` do projeto já usa produtos reais da loja.
 
 ## 7. Critérios de aceite
 
