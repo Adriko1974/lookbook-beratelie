@@ -171,6 +171,16 @@ function showImage(index) {
   modalImage.src = image.src;
   modalImage.alt = image.alt;
   modalCounter.textContent = `${currentIndex + 1} / ${total}`;
+  preloadNeighbors();
+}
+
+// Loads the previous and next photos in the background so changing photo feels instant.
+function preloadNeighbors() {
+  const total = currentImages.length;
+  if (total < 2) return;
+  [currentIndex + 1, currentIndex - 1].forEach((index) => {
+    new Image().src = currentImages[(index + total) % total].src;
+  });
 }
 
 /**
@@ -285,6 +295,13 @@ modalMedia.addEventListener('touchend', (event) => {
 
 const ALL_LABEL = 'Todas';
 
+// Live region read by screen readers (visually hidden in CSS).
+const galleryStatus = document.querySelector('.gallery__status');
+
+function announce(text) {
+  galleryStatus.textContent = text;
+}
+
 function getCollections(products) {
   // Unique collection names in alphabetical order (pt-BR rules, so accents sort naturally).
   const unique = [...new Set(products.map((product) => product.collection))];
@@ -306,6 +323,7 @@ function renderFilters(products) {
         ? products
         : products.filter((product) => product.collection === label);
       renderProducts(visible);
+      announce(`${visible.length} ${visible.length === 1 ? 'peça' : 'peças'}`);
     });
     return button;
   });
